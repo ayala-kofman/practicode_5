@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user1\\Documents\\\u05EA\u05DB\u05E0\u05D5\u05EA \u05E9\u05E0\u05D4 \u05D1 \u05EA\u05E9\u05E4\u05D6\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\practicode_4\\GitHubPortfolio\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ABE3C4F6-4C2A-4C44-996E-9268C504E76D}|GitHubPortfolio.Api\\GitHubPortfolio.Api.csproj|c:\\users\\user1\\documents\\\u05EA\u05DB\u05E0\u05D5\u05EA \u05E9\u05E0\u05D4 \u05D1 \u05EA\u05E9\u05E4\u05D6\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\practicode_4\\githubportfolio\\githubportfolio.api\\decorators\\cachedgithubservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABE3C4F6-4C2A-4C44-996E-9268C504E76D}|GitHubPortfolio.Api\\GitHubPortfolio.Api.csproj|solutionrelative:githubportfolio.api\\decorators\\cachedgithubservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABE3C4F6-4C2A-4C44-996E-9268C504E76D}|GitHubPortfolio.Api\\GitHubPortfolio.Api.csproj|c:\\users\\user1\\documents\\\u05EA\u05DB\u05E0\u05D5\u05EA \u05E9\u05E0\u05D4 \u05D1 \u05EA\u05E9\u05E4\u05D6\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\practicode_4\\githubportfolio\\githubportfolio.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABE3C4F6-4C2A-4C44-996E-9268C504E76D}|GitHubPortfolio.Api\\GitHubPortfolio.Api.csproj|solutionrelative:githubportfolio.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CachedGitHubService.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Documents\\\u05EA\u05DB\u05E0\u05D5\u05EA \u05E9\u05E0\u05D4 \u05D1 \u05EA\u05E9\u05E4\u05D6\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\practicode_4\\GitHubPortfolio\\GitHubPortfolio.Api\\Decorators\\CachedGitHubService.cs",
+              "RelativeDocumentMoniker": "GitHubPortfolio.Api\\Decorators\\CachedGitHubService.cs",
+              "ToolTip": "C:\\Users\\user1\\Documents\\\u05EA\u05DB\u05E0\u05D5\u05EA \u05E9\u05E0\u05D4 \u05D1 \u05EA\u05E9\u05E4\u05D6\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\practicode_4\\GitHubPortfolio\\GitHubPortfolio.Api\\Decorators\\CachedGitHubService.cs",
+              "RelativeToolTip": "GitHubPortfolio.Api\\Decorators\\CachedGitHubService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T19:14:17.567Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\user1\\Documents\\\u05EA\u05DB\u05E0\u05D5\u05EA \u05E9\u05E0\u05D4 \u05D1 \u05EA\u05E9\u05E4\u05D6\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\practicode_4\\GitHubPortfolio\\GitHubPortfolio.Api\\Program.cs",
+              "RelativeDocumentMoniker": "GitHubPortfolio.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\user1\\Documents\\\u05EA\u05DB\u05E0\u05D5\u05EA \u05E9\u05E0\u05D4 \u05D1 \u05EA\u05E9\u05E4\u05D6\\\u05E4\u05E8\u05E7\u05D8\u05D9\u05E7\u05D5\u05D3\\practicode_4\\GitHubPortfolio\\GitHubPortfolio.Api\\Program.cs",
+              "RelativeToolTip": "GitHubPortfolio.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T19:07:33.772Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

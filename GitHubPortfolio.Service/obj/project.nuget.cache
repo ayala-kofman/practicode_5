@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "mreHkD7GiMs=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\user1\\Documents\\תכנות שנה ב תשפז\\פרקטיקוד\\practicode_4\\GitHubPortfolio\\GitHubPortfolio.Service\\GitHubPortfolio.Service.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\user1\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\8.0.0\\microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512",
+    "C:\\Users\\user1\\.nuget\\packages\\microsoft.extensions.options\\8.0.2\\microsoft.extensions.options.8.0.2.nupkg.sha512",
+    "C:\\Users\\user1\\.nuget\\packages\\microsoft.extensions.primitives\\8.0.0\\microsoft.extensions.primitives.8.0.0.nupkg.sha512",
+    "C:\\Users\\user1\\.nuget\\packages\\octokit\\14.0.0\\octokit.14.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
